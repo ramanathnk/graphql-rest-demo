@@ -1,0 +1,18 @@
+type User {
+  id: ID!
+  name: String!
+  posts: [Post!]!
+}
+
+type Post {
+  id: ID!
+  title: String!
+  content: String
+  authorId: ID!
+}
+
+type Query {
+  userById(id: ID!): User
+  users: [User!]!
+  posts: [Post!]!
+}
