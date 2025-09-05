@@ -37,13 +37,6 @@
       <artifactId>spring-boot-starter-graphql</artifactId>
     </dependency>
 
-    <!-- DataLoader for batching (GraphQL) -->
-    <dependency>
-      <groupId>org.dataloader</groupId>
-      <artifactId>java-dataloader</artifactId>
-      <version>3.2.0</version>
-    </dependency>
-
     <!-- Optional: GraphiQL dev UI (runtime) -->
     <dependency>
       <groupId>com.graphql-java-kickstart</groupId>
